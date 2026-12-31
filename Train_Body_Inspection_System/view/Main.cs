@@ -13,6 +13,7 @@ namespace Train_Body_Inspection_System.view
 {
     public partial class Main : UIPage
     {
+        private Action<object> action;
         public Main()
         {
             InitializeComponent();

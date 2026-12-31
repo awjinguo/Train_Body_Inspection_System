@@ -14,6 +14,8 @@ namespace surface_defect.Helper
                 uipage.Parent = panel;
                 uipage.Dock = DockStyle.Fill;
                 uipage.Show();
+            
+            
             }
 
         }
