@@ -73,6 +73,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="common\GetParameterData.cs" />
     <Compile Include="Device\CameraconnectHelper.cs" />
     <Compile Include="Device\PLCconnectHelper.cs" />
     <Compile Include="Form1.cs">
@@ -143,8 +144,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="common\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

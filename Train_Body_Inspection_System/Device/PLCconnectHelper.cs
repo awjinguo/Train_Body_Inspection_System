@@ -24,20 +24,25 @@ namespace Train_Body_Inspection_System.Device
 
         public event Action<bool> _PLCDataRecived;
 
-        public PLCconnectHelper(CpuType cpuType, string ip,short rack,short slot) 
+       
+
+        public void Configure(CpuType cpuType, string ip, short rack, short slot)
         {
             this.ip = ip;
             this.rack = rack;
             this.slot = slot;
             this.cpuType = cpuType;
+
         }
 
-
         // 连接
-        public void PLCconnect() 
+        public bool PLCconnect() 
         {
+            // PLCdisconnect();
+            Plc.Close();
             Plc = new Plc(cpuType, ip, rack, slot);
             Plc.Open();
+            return true;
         }
 
         // 读取bool

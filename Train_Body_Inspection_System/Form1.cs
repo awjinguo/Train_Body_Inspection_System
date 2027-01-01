@@ -9,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Train_Body_Inspection_System.common;
 using Train_Body_Inspection_System.view;
 
 namespace Train_Body_Inspection_System
@@ -19,6 +20,7 @@ namespace Train_Body_Inspection_System
         private HistoryData HistoryData = new HistoryData();
         private ParameterSettings ParameterSettings = new ParameterSettings();
         private PositionCalibration PositionCalibration = new PositionCalibration();
+
         public Form1()
         {
             InitializeComponent();
@@ -47,6 +49,10 @@ namespace Train_Body_Inspection_System
         private void uiButton4_Click(object sender, EventArgs e)
         {
             FormHelper.FormShow(PositionCalibration, panel2); 
+        }
+        private void refreshMainmodel()
+        {
+            
         }
     }
 }

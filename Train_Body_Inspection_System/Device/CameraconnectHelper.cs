@@ -1,12 +1,6 @@
 ﻿using RtspClientSharp;
-using RtspClientSharp.RawFrames;
-using RtspClientSharp.RawFrames.Video;
 using System;
-using System.Collections.Generic;
-using System.Linq;
 using System.Net;
-using System.Text;
-using System.Threading.Tasks;
 namespace Train_Body_Inspection_System.Device
 {
     public class CameraconnectHelper
